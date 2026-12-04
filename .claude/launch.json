@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "bok",
+      "runtimeExecutable": "C:\\Program Files\\R\\R-4.5.2\\bin\\Rscript.exe",
+      "runtimeArgs": ["--vanilla", "-e", "servr::httd('docs', port = 4321, browser = FALSE, daemon = FALSE)"],
+      "port": 4321
+    },
+    {
+      "name": "blogg",
+      "runtimeExecutable": "C:\\Program Files\\R\\R-4.5.2\\bin\\Rscript.exe",
+      "runtimeArgs": ["--vanilla", "-e", "servr::httd('C:/Users/chris/OneDrive/R_claude/statistik-och-strunt/docs', port = 4331, browser = FALSE, daemon = FALSE)"],
+      "port": 4331
+    }
+  ]
+}
